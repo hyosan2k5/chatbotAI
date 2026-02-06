@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head> 
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bắp Của em</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top-header">
+  <!-- Nút menu ẩn -->
+  <div class="menu-icon" onclick="toggleMenu()">☰</div>
+  <!-- Logo web -->
+  <div class="logo-area">
+    <img src="Img Anh Hiếu/AH2.jpg" alt="Logo HyO" class="logo">
+    <h1 class="site-name">Anh Bắp🌽</h1>
+  </div>
+  <!-- Nút đăng nhập -->
+  <button class="login-btn">Đăng nhập</button>
+</header>
+<!-- Menu ẩn (hiện ra khi bấm ☰) -->
+<div id="hidden-menu" class="hidden-menu">
+  <a href="#">Chuyên Gia Tư Vấn🧑‍⚕️👩‍⚕️</a>
+  <a href="#">Trò chuyện <br>(Cùng Người Lạ) 👥</br></a>
+  <a href="#">Thay Giọng nói (AI)🗣️</a>
+  <a href="#">Lịch Sử Chat 📜</a>
+  <a href="#">Ngôn Ngữ🌏</a>
+</div>
+<!-- ===== MAIN CONTENT (BỌC LẠI) ===== -->
+<div class="main-content">
+
+  <!-- KHUNG CHAT CÓ VIỀN ANIMATION -->
+  <div class="chat-wrapper">
+    <div class="chat-scroll">
+    <div id="chat-area" class="chat-area"></div>
+    </div>
+  </div>
+  <!-- THANH NHẬP CHAT -->
+  <div class="chatbot-bar">
+    <input
+      type="text"
+      id="user-input"
+      placeholder="Bạn đang gặp vấn đề gì? Hãy chia sẻ với mình nhé..."
+    >
+
+    <button class="send-circle" onclick="sendMessage()">Gửi</button>
+
+    <div class="start-circle" onclick="startChat()">Bắt Đầu</div>
+  </div>
+</div>
+<!-- ===== END MAIN CONTENT ===== -->
+    <!-- FOOTER -->
+    <footer class="footer">
+        <p>© 2026 hyosan2k5@gmail.com | Bản Quyền này chỉ dành cho Ngốc Của Anh Bắp 💖.</p>
+    </footer>
+</body>
+<script src="script.js"></script>
+</html>
